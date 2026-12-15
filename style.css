@@ -48,22 +48,6 @@ body {
 
 main {
     flex: 1;
-    /* Calm the mosaic behind the reading column; it stays visible at the edges. */
-    background: linear-gradient(90deg,
-        rgba(250, 248, 242, 0) 0%,
-        rgba(250, 248, 242, 0.9) 14%,
-        rgba(250, 248, 242, 0.9) 86%,
-        rgba(250, 248, 242, 0) 100%);
-}
-
-.site-header {
-    background: radial-gradient(ellipse 60% 85% at 50% 50%, rgba(250, 248, 242, 0.95) 40%, rgba(250, 248, 242, 0) 100%);
-}
-
-@media (max-width: 760px) {
-    main {
-        background: rgba(250, 248, 242, 0.88);
-    }
 }
 
 a {
@@ -299,8 +283,20 @@ nav a.active {
 /* --- Categories --- */
 .category-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 24px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+@media (max-width: 860px) {
+    .category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 .category {
@@ -308,7 +304,7 @@ nav a.active {
     border: 1px solid var(--line);
     border-top: 3px solid var(--tone);
     border-radius: var(--radius);
-    padding: 32px 26px;
+    padding: 28px 20px;
     text-align: center;
     transition: transform 0.25s, box-shadow 0.25s;
 }
