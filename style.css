@@ -6,11 +6,12 @@
     --cream: #faf8f2;
     --paper: #fffdf8;
     --sand: #efe4cf;
-    --brown: #3d2e25;
-    --brown-soft: #6f6053;
-    --brown-muted: #a89888;
+    --brown: #33261e;
+    --brown-soft: #4f4136;
+    --brown-muted: #7d6e61;
+    --on-dark: #d9ccbb;
     --line: #e7dfd3;
-    --copper: #c8844a;
+    --copper: #b8733b;
     --rust: #b0613a;
     --olive: #7f8f52;
     --mustard: #cf9f35;
@@ -41,12 +42,28 @@ body {
     background: var(--cream) url("images/mosaic.svg") center top / 88px 88px repeat;
     color: var(--brown);
     font-family: var(--sans);
-    font-size: 1rem;
-    line-height: 1.65;
+    font-size: 1.0625rem;
+    line-height: 1.7;
 }
 
 main {
     flex: 1;
+    /* Calm the mosaic behind the reading column; it stays visible at the edges. */
+    background: linear-gradient(90deg,
+        rgba(250, 248, 242, 0) 0%,
+        rgba(250, 248, 242, 0.9) 14%,
+        rgba(250, 248, 242, 0.9) 86%,
+        rgba(250, 248, 242, 0) 100%);
+}
+
+.site-header {
+    background: radial-gradient(ellipse 60% 85% at 50% 50%, rgba(250, 248, 242, 0.95) 40%, rgba(250, 248, 242, 0) 100%);
+}
+
+@media (max-width: 760px) {
+    main {
+        background: rgba(250, 248, 242, 0.88);
+    }
 }
 
 a {
@@ -266,7 +283,7 @@ nav a.active {
 .hero-sub {
     max-width: 520px;
     margin: 16px auto 0;
-    font-weight: 300;
+    font-weight: 400;
     font-size: 1.1rem;
     color: rgba(255, 255, 255, 0.88);
 }
@@ -487,7 +504,8 @@ nav a.active {
 }
 
 .item-cat {
-    font-size: 0.7rem;
+    font-size: 0.75rem;
+    font-weight: 700;
     letter-spacing: 2px;
     text-transform: uppercase;
     color: var(--copper);
@@ -503,7 +521,7 @@ nav a.active {
 
 .item-body p:last-child {
     color: var(--brown-soft);
-    font-size: 0.9rem;
+    font-size: 0.95rem;
 }
 
 .gallery-cta {
@@ -611,7 +629,7 @@ nav a.active {
 /* --- Footer --- */
 .site-footer {
     background: var(--brown);
-    color: var(--brown-muted);
+    color: var(--on-dark);
     text-align: center;
     padding: 40px 5%;
     font-size: 0.85rem;
