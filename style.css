@@ -13,7 +13,7 @@
     --line: #e7dfd3;
     --copper: #b8733b;
     --rust: #b0613a;
-    --olive: #7f8f52;
+    --green: #385335;
     --mustard: #cf9f35;
 
     --serif: 'Playfair Display', Georgia, serif;
@@ -75,7 +75,7 @@ a {
 
 /* --- Announcement bar --- */
 .announcement-bar {
-    background: var(--olive);
+    background: var(--green);
     color: #fff;
     text-align: center;
     padding: 8px 16px;
@@ -271,7 +271,7 @@ nav a.active {
     color: #fff;
     background:
         radial-gradient(circle at 20% 20%, rgba(207, 159, 53, 0.35), transparent 55%),
-        radial-gradient(circle at 85% 80%, rgba(127, 143, 82, 0.35), transparent 55%),
+        radial-gradient(circle at 85% 80%, rgba(56, 83, 53, 0.45), transparent 55%),
         linear-gradient(135deg, #5a4030 0%, #3d2e25 100%);
 }
 
@@ -393,7 +393,7 @@ nav a.active {
 
 .c-shelf  { color: var(--brown-muted); stroke: var(--brown-muted); }
 .c-crate  { stroke: var(--copper); }
-.c-vase   { stroke: var(--olive); animation: wobble 3s ease-in-out infinite; transform-origin: 132px 120px; }
+.c-vase   { stroke: var(--green); animation: wobble 3s ease-in-out infinite; transform-origin: 132px 120px; }
 .c-lamp   { stroke: var(--mustard); }
 .c-sparkle { stroke: var(--mustard); animation: twinkle 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
 .c-sparkle--late { animation-delay: 1.2s; }
