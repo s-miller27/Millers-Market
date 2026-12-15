@@ -39,6 +39,24 @@
     window.addEventListener('hashchange', route);
     route();
 
+    // --- Shop category filters ---
+    var filters = document.querySelectorAll('.filter');
+    var items = document.querySelectorAll('.item');
+
+    filters.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var cat = btn.dataset.filter;
+            filters.forEach(function (b) {
+                var on = b === btn;
+                b.classList.toggle('is-active', on);
+                b.setAttribute('aria-pressed', on ? 'true' : 'false');
+            });
+            items.forEach(function (item) {
+                item.hidden = cat !== 'all' && item.dataset.category !== cat;
+            });
+        });
+    });
+
     var year = document.getElementById('year');
     if (year) year.textContent = new Date().getFullYear();
 })();
