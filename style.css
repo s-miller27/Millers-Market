@@ -37,7 +37,8 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    background: var(--cream);
+    /* Marble flower mosaic, inspired by a stone tile */
+    background: var(--cream) url("images/mosaic.svg") center top / 88px 88px repeat;
     color: var(--brown);
     font-family: var(--sans);
     font-size: 1rem;
