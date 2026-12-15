@@ -92,8 +92,11 @@ a {
 
 /* --- Header --- */
 .site-header {
-    padding: 44px 5% 28px;
+    padding: 40px 5% 26px;
     text-align: center;
+    background: var(--cream);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 4px 18px rgba(61, 46, 37, 0.05);
 }
 
 .logo {
@@ -161,6 +164,19 @@ nav a.active {
 }
 
 /* --- Shared layout --- */
+/* Solid card behind text-heavy pages so the mosaic shows around it, not behind the words */
+.panel {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: clamp(28px, 5vw, 56px);
+}
+
+.panel .contact-card {
+    background: var(--cream);
+}
+
 .container {
     max-width: 1120px;
     margin: 0 auto;
@@ -238,7 +254,7 @@ nav a.active {
 
 /* --- Hero --- */
 .hero {
-    margin: 0 5%;
+    margin: 36px 5% 0;
     border-radius: var(--radius);
     min-height: clamp(360px, 58vh, 560px);
     display: flex;
