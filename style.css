@@ -105,17 +105,23 @@ a {
     text-decoration: none;
 }
 
-.logo-title {
+.logo-badge {
     display: block;
-    font-family: var(--serif);
-    font-size: clamp(2.2rem, 6vw, 3.4rem);
-    line-height: 1.1;
-    letter-spacing: 0.5px;
+    width: clamp(110px, 18vw, 150px);
+    height: auto;
+    margin: 0 auto;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px var(--line), 0 6px 18px rgba(61, 46, 37, 0.10);
+    transition: transform 0.3s ease;
+}
+
+.logo:hover .logo-badge {
+    transform: rotate(-4deg) scale(1.03);
 }
 
 .logo-tagline {
     display: block;
-    margin-top: 8px;
+    margin-top: 14px;
     font-size: 0.8rem;
     letter-spacing: 3.5px;
     text-transform: uppercase;
@@ -638,10 +644,12 @@ nav a.active {
     font-size: 0.85rem;
 }
 
-.footer-title {
-    font-family: var(--serif);
-    font-size: 1.3rem;
-    color: var(--sand);
+.footer-badge {
+    display: block;
+    width: 72px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 50%;
 }
 
 .footer-links {
